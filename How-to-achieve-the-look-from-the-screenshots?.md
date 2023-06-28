@@ -2,6 +2,9 @@ If you want to achieve the look from the screenshots as close as possible, here 
 
 # Settings
 ![General settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsGeneral.png)
+
+You'll need to download and install the fonts [Lato](https://www.latofonts.com/) and [FiraCode](https://github.com/tonsky/FiraCode), if you want to use them like I did in the theme, but you are free to use the fonts you like!
+
 ![Advanced settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsAdvanced.png)
 ![Details view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsDetailsView.png)
 ![Grid view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsGridView.png)
@@ -13,14 +16,28 @@ If you want to achieve the look from the screenshots as close as possible, here 
 ### Extra Metadata Loader
 ![Extra Metadata Loader settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/AddOnsExtraMetadata.png)
 
+This add-on is needed to display the game logos. Make sure to download logos using the add-on, if you want to display them.
+
 ### ThemeExtras
+
+You just need to have this one installed to display platform banners and link icons. You can change the actual logos and icons in the add-on settings.
 
 ### ThemeModifier
 ![ThemeModifier settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/AddOnsThemeModifier.png)
+
+With this add-on you can toggle some settings specific to the theme itself.
 
 ## Optional
 ### Duplicate Hider
 ![Duplicate Hider settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/AddOnsDuplicateHider.png)
 
+Needed to display the platforms on hover in the detail view list.
+
 ### Library Manager
 ![Library Manager settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/AddOnsLibraryManagement.png)
+
+Needed to display feature icons next to the buttons in details view.
+
+### others
+
+CheckDLC, CheckLocalizations, GameActivity, HowLogToBeat, ScreenshotVisualizer, SuccessStory and SystemChecker all show buttons in details view if you toggled the "Display the plugin button" in the Appearance tab of the respective add-on.
