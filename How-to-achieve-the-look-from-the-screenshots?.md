@@ -9,6 +9,9 @@ You'll need to download and install the fonts [Lato](https://www.latofonts.com/)
 ![Details view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsDetailsView.png)
 ![Grid view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsGridView.png)
 ![Layout settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsLayout.png)
+
+The "Grid view details position" is the one value you'll definitely need to change, if you have a lower screen resolution than 3440x1440! The rest could probably fit most resolutions.
+
 ![Top panel settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsTopPanel.png)
 
 # Add-ons
