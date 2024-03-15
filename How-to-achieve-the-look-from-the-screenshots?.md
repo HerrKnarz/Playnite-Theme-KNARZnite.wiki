@@ -41,6 +41,15 @@ Needed to display the platforms on hover in the detail view list.
 
 Needed to display feature icons next to the buttons in details view.
 
+### HowLongToBeat
+![HowLongToBeat settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/AddOnsHowLongToBeat.png)
+
+Needed to display the time to beat a game. The colors from the screenshots are:
+- Time Played: #FF121212
+- Main Story / Solo: #FF5F2319
+- Main + extra / Co-Op: #FF883224
+- Completionist / Vs: #FFEB6047
+
 ### others
 
-CheckDLC, CheckLocalizations, GameActivity, HowLogToBeat, ScreenshotVisualizer, SuccessStory and SystemChecker all show buttons in details view if you toggled the "Display the plugin button" in the Appearance tab of the respective add-on.
+CheckDLC, CheckLocalizations, GameActivity, ScreenshotVisualizer, SuccessStory and SystemChecker all show buttons in details view if you toggled the "Display the plugin button" in the Appearance tab of the respective add-on.
