@@ -46,9 +46,9 @@ Needed to display feature icons next to the buttons in details view.
 
 Needed to display the time to beat a game. The colors from the screenshots are:
 - Time Played: #FF121212
-- Main Story / Solo: #FF5F2319
-- Main + extra / Co-Op: #FF883224
-- Completionist / Vs: #FFEB6047
+- Main Story / Solo: #FF1C6A75
+- Main + extra / Co-Op: #FF3797A2
+- Completionist / Vs: #FF6CC9D1
 
 ### others
 
