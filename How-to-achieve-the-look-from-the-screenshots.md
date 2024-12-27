@@ -3,7 +3,7 @@ If you want to achieve the look from the screenshots as close as possible, here 
 # Settings
 ![General settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsGeneral.png)
 
-You can use the fonts you like, but since different fonts affect how the columns in the details panel are aligned, I recommend to use Corbel as the application font. It's included in Windows. You'll need to download the font [FiraCode](https://github.com/tonsky/FiraCode), if you want to use it, too.
+You can use the fonts you like, but since different fonts affect how the columns in the details panel are aligned and some fonts don't support small caps as used in the captions for the tabs, I recommend to use Corbel as the application font. It's included in Windows. You'll need to download the font [FiraCode](https://github.com/tonsky/FiraCode), if you want to use it, too.
 
 ![Advanced settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsAdvanced.png)
 ![Details view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsDetailsView.png)
