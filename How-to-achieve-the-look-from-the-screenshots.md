@@ -7,6 +7,9 @@ You can use the fonts you like, but since different fonts affect how the columns
 
 ![Advanced settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsAdvanced.png)
 ![Details view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsDetailsView.png)
+
+To display some of the fields (basically all that also appear in the Library Manager window of Playnite) you need to have the addon [Metadata Utilities](https://knarzwerk.de/playnite-extensions/metadata-utilities/) installed, because the theme replaces the controls for those fields to enable editing them directly in the details view.
+
 ![Grid view settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsGridView.png)
 ![Layout settings](https://github.com/HerrKnarz/Playnite-Theme-KNARZnite/blob/main/screenshots/Settings/SettingsLayout.png)
 
